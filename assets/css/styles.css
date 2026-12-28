@@ -437,6 +437,8 @@ p {
   .sidebar-wrapper {
     position: static;
     width: inherit;
+    min-height: 0;
+    padding-bottom: 20px;
   }
   .main-wrapper {
     padding: 24px;
@@ -450,6 +452,10 @@ p {
   }
   .main-wrapper .upper-row {
     margin-bottom: 0;
+  }
+  .main-wrapper .column2 {
+    float: none;
+    width: auto;
   }
 }
 /* Small devices (tablets, 768px and up) */
